@@ -1,0 +1,14 @@
+{
+  "case_id": "syn_repeated_icons",
+  "category": "repeated_similar",
+  "display_generation": 1,
+  "frame_sha256": "ac7ada015dac372e4368fc6530ebb9c1997310b587a51fb6901291e7c1f04cdd",
+  "notes": "12 identical star icons; goal is index 6. Template matches all \u2014 ranking/duplicate-resolution trap.",
+  "scale": 1.0,
+  "schema": "vt.visual_benchmark.meta/1",
+  "source": {
+    "generator": "build_corpus.py",
+    "type": "synthetic"
+  },
+  "theme": "dark"
+}

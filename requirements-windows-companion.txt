@@ -1,0 +1,19 @@
+# Native Windows runtime for ``python -m src windows-companion``.
+#
+# Keep this separate from requirements.txt: that frozen Linux-host baseline
+# pins opencv-python-headless 4.13.0.92, for which the registered Windows
+# package index publishes no compatible wheel. RapidOCR also declares the
+# regular opencv-python distribution, so the companion pins exactly one
+# regular Windows wheel rather than installing two distributions that own the
+# same cv2 module. Qualify this runtime on the live host before a product claim.
+# Use regular CPython 3.11; free-threaded 3.14 has no PyWin32 wheel here.
+
+uiautomation==2.0.29
+pywinauto==0.6.9
+pyautogui==0.9.54
+mss==10.2.0
+opencv-python==4.14.0.94
+numpy==2.4.6
+websockets==17.0.1
+rapidocr-onnxruntime==1.2.3
+onnxruntime==1.27.0

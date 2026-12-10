@@ -1,0 +1,14 @@
+{
+  "case_id": "syn_animation_toast_slide",
+  "category": "animation",
+  "display_generation": 1,
+  "frame_sha256": "65720404af2ef25412ab672574c647cc73d782a1d5af6fae2e495dbdc2870b19",
+  "notes": "Slide-in toast mid-animation; goal Save.",
+  "scale": 1.0,
+  "schema": "vt.visual_benchmark.meta/1",
+  "source": {
+    "generator": "build_corpus.py",
+    "type": "synthetic"
+  },
+  "theme": "light"
+}

@@ -1,0 +1,44 @@
+{
+  "case_id": "syn_occlusion_modal",
+  "expectation": "hit",
+  "goal": "ok",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 40,
+        "left": 320,
+        "top": 290,
+        "width": 90
+      },
+      "description": "modal OK (visible)",
+      "id": "ok",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 40,
+        "left": 200,
+        "top": 290,
+        "width": 100
+      },
+      "description": "modal Cancel (visible)",
+      "id": "cancel",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 80,
+        "top": 60,
+        "width": 130
+      },
+      "description": "underlying Delete, dimmed under modal overlay",
+      "id": "delete",
+      "kind": "button"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

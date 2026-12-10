@@ -1,0 +1,81 @@
+{
+  "case_id": "syn_icon_grid_two_rows",
+  "expectation": "hit",
+  "fallback_population": true,
+  "goal": "icon_trash",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 64,
+        "left": 40,
+        "top": 30,
+        "width": 64
+      },
+      "description": "folder grid icon",
+      "id": "icon_folder",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 64,
+        "left": 152,
+        "top": 30,
+        "width": 64
+      },
+      "description": "search grid icon",
+      "id": "icon_search",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 64,
+        "left": 264,
+        "top": 30,
+        "width": 64
+      },
+      "description": "gear grid icon",
+      "id": "icon_gear",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 64,
+        "left": 40,
+        "top": 126,
+        "width": 64
+      },
+      "description": "star grid icon",
+      "id": "icon_star",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 64,
+        "left": 152,
+        "top": 126,
+        "width": 64
+      },
+      "description": "trash grid icon",
+      "id": "icon_trash",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 64,
+        "left": 264,
+        "top": 126,
+        "width": 64
+      },
+      "description": "play grid icon",
+      "id": "icon_play",
+      "kind": "icon_button"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

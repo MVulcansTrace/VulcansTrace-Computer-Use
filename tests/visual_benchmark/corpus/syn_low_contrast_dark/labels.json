@@ -1,0 +1,32 @@
+{
+  "case_id": "syn_low_contrast_dark",
+  "expectation": "hit",
+  "goal": "deploy",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 40,
+        "top": 70,
+        "width": 130
+      },
+      "description": "",
+      "id": "deploy",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 190,
+        "top": 70,
+        "width": 130
+      },
+      "description": "",
+      "id": "cancel",
+      "kind": "button"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

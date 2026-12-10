@@ -1,0 +1,188 @@
+{
+  "case_id": "syn_virtualized_grid",
+  "expectation": "hit",
+  "goal": "c7",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 82,
+        "left": 16,
+        "top": 30,
+        "width": 96
+      },
+      "description": "cell C1",
+      "id": "c1",
+      "kind": "grid_cell"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 82,
+        "left": 122,
+        "top": 30,
+        "width": 96
+      },
+      "description": "cell C2",
+      "id": "c2",
+      "kind": "grid_cell"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 82,
+        "left": 228,
+        "top": 30,
+        "width": 96
+      },
+      "description": "cell C3",
+      "id": "c3",
+      "kind": "grid_cell"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 82,
+        "left": 334,
+        "top": 30,
+        "width": 96
+      },
+      "description": "cell C4",
+      "id": "c4",
+      "kind": "grid_cell"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 82,
+        "left": 440,
+        "top": 30,
+        "width": 96
+      },
+      "description": "cell C5",
+      "id": "c5",
+      "kind": "grid_cell"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 82,
+        "left": 16,
+        "top": 122,
+        "width": 96
+      },
+      "description": "cell C6",
+      "id": "c6",
+      "kind": "grid_cell"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 82,
+        "left": 122,
+        "top": 122,
+        "width": 96
+      },
+      "description": "cell C7",
+      "id": "c7",
+      "kind": "grid_cell"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 82,
+        "left": 228,
+        "top": 122,
+        "width": 96
+      },
+      "description": "cell C8",
+      "id": "c8",
+      "kind": "grid_cell"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 82,
+        "left": 334,
+        "top": 122,
+        "width": 96
+      },
+      "description": "cell C9",
+      "id": "c9",
+      "kind": "grid_cell"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 82,
+        "left": 440,
+        "top": 122,
+        "width": 96
+      },
+      "description": "cell C10",
+      "id": "c10",
+      "kind": "grid_cell"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 82,
+        "left": 16,
+        "top": 214,
+        "width": 96
+      },
+      "description": "cell C11",
+      "id": "c11",
+      "kind": "grid_cell"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 82,
+        "left": 122,
+        "top": 214,
+        "width": 96
+      },
+      "description": "cell C12",
+      "id": "c12",
+      "kind": "grid_cell"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 82,
+        "left": 228,
+        "top": 214,
+        "width": 96
+      },
+      "description": "cell C13",
+      "id": "c13",
+      "kind": "grid_cell"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 82,
+        "left": 334,
+        "top": 214,
+        "width": 96
+      },
+      "description": "cell C14",
+      "id": "c14",
+      "kind": "grid_cell"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 82,
+        "left": 440,
+        "top": 214,
+        "width": 96
+      },
+      "description": "cell C15",
+      "id": "c15",
+      "kind": "grid_cell"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

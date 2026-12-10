@@ -1,0 +1,14 @@
+{
+  "case_id": "syn_icon_only_dark",
+  "category": "icon_only",
+  "display_generation": 1,
+  "frame_sha256": "bbb546fb34724d6d4fd2ba5c4f03ccae819c89e4a979cdfe7561bf260dd89db9",
+  "notes": "Dark-theme icon-only toolbar; goal is the star icon.",
+  "scale": 1.0,
+  "schema": "vt.visual_benchmark.meta/1",
+  "source": {
+    "generator": "build_corpus.py",
+    "type": "synthetic"
+  },
+  "theme": "dark"
+}

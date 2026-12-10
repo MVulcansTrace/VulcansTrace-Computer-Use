@@ -1,0 +1,15 @@
+{
+  "case_id": "live_schedule_modal",
+  "category": "occlusion",
+  "display_generation": 1,
+  "frame_sha256": "2a4ea160dffab84e37537aaa0beb030b46cbb94d8762e0eef42ef737e25c6fc9",
+  "notes": "Add Schedule modal (dark), live capture, window-cropped. Goal is the Save button, partially clipped at the frame edge.",
+  "scale": 1.0,
+  "schema": "vt.visual_benchmark.meta/1",
+  "source": {
+    "evidence_dir": "results/flake_campaign/add_schedule_modal/run-002/scenarios/add_schedule_modal/20260808T170743-9f58248b/evidence/0002_act_click/screenshot.png",
+    "harvested_utc": "2026-08-09",
+    "type": "live"
+  },
+  "theme": "dark"
+}

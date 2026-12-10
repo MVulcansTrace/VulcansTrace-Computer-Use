@@ -1,0 +1,34 @@
+{
+    "exe": "C:\\Program Files\\VulcansTrace\\VulcansTrace.exe",
+    "actions": [
+        {"type": "launch"},
+        {"type": "find_window", "title_re": "VulcansTrace"},
+        {
+            "type": "set_text",
+            "automation_id": "txtInput",
+            "text_value": "scan target text here"
+        },
+        {
+            "type": "select_combo",
+            "automation_id": "cmbScanMode",
+            "value": "Deep Scan"
+        },
+        {
+            "type": "click",
+            "automation_id": "btnScan"
+        },
+        {
+            "type": "wait",
+            "seconds": 5
+        },
+        {
+            "type": "click",
+            "automation_id": "btnResults"
+        },
+        {
+            "type": "screenshot",
+            "output": "results.png"
+        },
+        {"type": "close_app"}
+    ]
+}

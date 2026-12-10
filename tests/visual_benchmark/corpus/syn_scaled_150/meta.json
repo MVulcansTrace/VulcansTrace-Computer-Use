@@ -1,0 +1,14 @@
+{
+  "case_id": "syn_scaled_150",
+  "category": "scaled_resized",
+  "display_generation": 1,
+  "frame_sha256": "2bdc8dece78a3df35f405d966a201042147e5b2ae625e0ffb3c6fc1d8fc56387",
+  "notes": "Same layout rendered at 1.5x; goal Submit.",
+  "scale": 1.5,
+  "schema": "vt.visual_benchmark.meta/1",
+  "source": {
+    "generator": "build_corpus.py",
+    "type": "synthetic"
+  },
+  "theme": "light"
+}

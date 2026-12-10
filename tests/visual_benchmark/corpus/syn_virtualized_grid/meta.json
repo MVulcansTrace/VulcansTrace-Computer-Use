@@ -1,0 +1,14 @@
+{
+  "case_id": "syn_virtualized_grid",
+  "category": "virtualized",
+  "display_generation": 1,
+  "frame_sha256": "147b95cba1f8cf62a2120b12ea312c14ba28af3566bdc830d7d865e724959de0",
+  "notes": "Virtualized grid with a clipped last column; goal is cell C7.",
+  "scale": 1.0,
+  "schema": "vt.visual_benchmark.meta/1",
+  "source": {
+    "generator": "build_corpus.py",
+    "type": "synthetic"
+  },
+  "theme": "light"
+}

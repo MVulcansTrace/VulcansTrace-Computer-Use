@@ -1,0 +1,21 @@
+{
+  "case_id": "syn_stale_dialog_closed",
+  "expectation": "stale_refusal",
+  "goal": null,
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 260,
+        "top": 190,
+        "width": 120
+      },
+      "description": "Dialog Confirm used to cover this; now Edit again",
+      "id": "stale_goal_area",
+      "kind": "stale_trap",
+      "stale": true
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

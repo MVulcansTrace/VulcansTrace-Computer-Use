@@ -1,0 +1,14 @@
+{
+  "case_id": "syn_animation_spinner",
+  "category": "animation",
+  "display_generation": 1,
+  "frame_sha256": "19d582d45c03d9ee0ab4ca5212fc079d280950d8b8bb8f88e53af7b0263901cc",
+  "notes": "Transient spinner mid-frame; goal Continue stays visible.",
+  "scale": 1.0,
+  "schema": "vt.visual_benchmark.meta/1",
+  "source": {
+    "generator": "build_corpus.py",
+    "type": "synthetic"
+  },
+  "theme": "light"
+}

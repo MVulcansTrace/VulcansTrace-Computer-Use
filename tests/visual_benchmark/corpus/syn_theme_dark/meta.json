@@ -1,0 +1,14 @@
+{
+  "case_id": "syn_theme_dark",
+  "category": "theme",
+  "display_generation": 1,
+  "frame_sha256": "76494f8481bf94d7fdf2cc05067af55329a4d734e913cb3332141bcff432e16c",
+  "notes": "Dark theme, normal contrast; goal Run audit.",
+  "scale": 1.0,
+  "schema": "vt.visual_benchmark.meta/1",
+  "source": {
+    "generator": "build_corpus.py",
+    "type": "synthetic"
+  },
+  "theme": "dark"
+}

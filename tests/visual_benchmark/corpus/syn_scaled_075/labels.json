@@ -1,0 +1,32 @@
+{
+  "case_id": "syn_scaled_075",
+  "expectation": "hit",
+  "goal": "submit",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 36,
+        "left": 150,
+        "top": 240,
+        "width": 105
+      },
+      "description": "",
+      "id": "submit",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 36,
+        "left": 270,
+        "top": 240,
+        "width": 105
+      },
+      "description": "",
+      "id": "reset",
+      "kind": "button"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

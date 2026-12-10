@@ -1,0 +1,14 @@
+{
+  "case_id": "syn_occlusion_modal",
+  "category": "occlusion",
+  "display_generation": 1,
+  "frame_sha256": "d8dd59091da292a723a75eeea1639b92cb021e31bdcb2ef6d0dd4f0847827b9e",
+  "notes": "Modal over main UI; goal is the modal OK; Delete is dimmed beneath.",
+  "scale": 1.0,
+  "schema": "vt.visual_benchmark.meta/1",
+  "source": {
+    "generator": "build_corpus.py",
+    "type": "synthetic"
+  },
+  "theme": "light"
+}

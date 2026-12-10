@@ -1,0 +1,105 @@
+{
+  "case_id": "syn_missing_peers_dial_cluster",
+  "expectation": "hit",
+  "fallback_population": true,
+  "goal": "dial_disk",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 88,
+        "left": 46,
+        "top": 66,
+        "width": 88
+      },
+      "description": "CPU gauge dial",
+      "id": "dial_cpu",
+      "kind": "dial"
+    },
+    {
+      "actionable": false,
+      "bbox": {
+        "height": 24,
+        "left": 60,
+        "top": 166,
+        "width": 60
+      },
+      "description": "",
+      "id": "label_cpu",
+      "kind": "dial_label"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 88,
+        "left": 196,
+        "top": 66,
+        "width": 88
+      },
+      "description": "MEM gauge dial",
+      "id": "dial_mem",
+      "kind": "dial"
+    },
+    {
+      "actionable": false,
+      "bbox": {
+        "height": 24,
+        "left": 210,
+        "top": 166,
+        "width": 60
+      },
+      "description": "",
+      "id": "label_mem",
+      "kind": "dial_label"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 88,
+        "left": 346,
+        "top": 66,
+        "width": 88
+      },
+      "description": "DISK gauge dial",
+      "id": "dial_disk",
+      "kind": "dial"
+    },
+    {
+      "actionable": false,
+      "bbox": {
+        "height": 24,
+        "left": 360,
+        "top": 166,
+        "width": 60
+      },
+      "description": "",
+      "id": "label_disk",
+      "kind": "dial_label"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 88,
+        "left": 496,
+        "top": 66,
+        "width": 88
+      },
+      "description": "NET gauge dial",
+      "id": "dial_net",
+      "kind": "dial"
+    },
+    {
+      "actionable": false,
+      "bbox": {
+        "height": 24,
+        "left": 510,
+        "top": 166,
+        "width": 60
+      },
+      "description": "",
+      "id": "label_net",
+      "kind": "dial_label"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

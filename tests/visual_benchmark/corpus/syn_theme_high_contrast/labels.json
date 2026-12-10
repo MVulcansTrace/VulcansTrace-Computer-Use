@@ -1,0 +1,32 @@
+{
+  "case_id": "syn_theme_high_contrast",
+  "expectation": "hit",
+  "goal": "ok",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 52,
+        "left": 60,
+        "top": 120,
+        "width": 140
+      },
+      "description": "",
+      "id": "ok",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 52,
+        "left": 240,
+        "top": 120,
+        "width": 140
+      },
+      "description": "",
+      "id": "cancel",
+      "kind": "button"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

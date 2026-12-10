@@ -1,0 +1,122 @@
+# ``setup.py`` adds the Linux display custody and worker evidence guards
+# and the platform wheel tag. Setuptools 70.1 is the first to ship
+# ``bdist_wheel`` itself.
+[build-system]
+requires = ["setuptools>=70.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vulcanstrace-computer-use"
+version = "0.1.0"
+description = "VulcansTrace Computer Use — agent-facing desktop control and observability."
+readme = "README.md"
+requires-python = ">=3.11"
+# Console entry point.
+scripts.vtcu = "src.cli:main"
+# Runtime dependencies. Pins match the frozen host baseline recorded in
+# ``requirements.txt`` (Linux host) and ``requirements-windows-companion.txt``
+# (Windows companion). Keep the markers narrow: the Windows companion's
+# RapidOCR runtime lives in a separate contract, never in this portable set.
+dependencies = [
+    # Cross-platform capture / vision
+    "mss==10.2.0",
+    "numpy==2.4.6",
+    # CDP / WebSocket transport
+    "websockets==17.0.1",
+    # Linux backend uses the headless OpenCV build (no GUI deps).
+    "opencv-python-headless==4.13.0.92; sys_platform == 'linux'",
+    # Windows backend needs the full OpenCV distribution plus the
+    # UIAutomation wrappers for tree access. The companion runtime
+    # is *not* pulled in here — it has its own manifest.
+    "opencv-python==4.14.0.94; sys_platform == 'win32'",
+    "uiautomation==2.0.29; sys_platform == 'win32'",
+    "pywinauto==0.6.9; sys_platform == 'win32'",
+]
+
+[project.optional-dependencies]
+test = [
+    "pytest==9.0.3",
+    "pytest-xdist==3.6.1",
+]
+
+# Package discovery is explicit — ``src`` plus every subpackage so flat
+# subpackages such as ``src.platform`` are picked up.
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src", "src.*"]
+namespaces = false
+
+[tool.setuptools]
+include-package-data = false
+
+# Packaged GNOME Shell 50 capture-broker extension resources (opt-in nested
+# cell broker). Staged verbatim into the cell's private XDG_DATA_HOME at
+# startup, so they must ship in the built wheel.
+[tool.setuptools.package-data]
+"src.backends.linux.mutter_broker" = [
+    "org.vtcu.native_capture/*",
+    "org.vtcu.native_capture/**/*",
+]
+# Each plain library ships with its source.
+"src.backends.linux" = ["_xdisplay_custody.c"]
+"src.workers" = ["_evidence_guard.c"]
+
+# Ruff is an ADVISORY linter only. There is deliberately no formatter and no
+# `ruff format` step: the codebase carries a registered diff-hygiene
+# verification gate and an evidence chain that binds exact file digests, so a
+# mass reformat is never allowed to ride along with evidence-bearing work.
+# The selected rules catch real defects (undefined names, parse errors,
+# missing final newlines) without imposing a style. `ruff check` is
+# expected to be clean, so any new finding is a
+# genuine signal. F401 (unused imports — often intentional fixture/re-export
+# imports), F841 (unused locals — some are intentional side-effect calls),
+# and F811 (benign local shadowing) stay deliberately unselected.
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+extend-exclude = [
+    "state*",
+    "st_*",
+    "results",
+    "session-results",
+    "observations",
+    "screenshots",
+    "output",
+    "out",
+    ".venv",
+]
+
+# The type checker had NO config, so it ran at full strictness over everything
+# `ruff` is deliberately told to skip - including one-shot evidence probes under
+# `state/`. A 100-line read-only probe against untyped `uiautomation` produced
+# 13 errors and 55 warnings, none of them a defect: every one was
+# `reportAny`/`reportUnknownMemberType` restating that a third-party COM wrapper
+# ships no stubs. That is not a signal, and it buries real diagnostics in the
+# files that matter. `src` and `tests` are the product; `state` is evidence.
+#
+# EXACTLY ONE table: basedpyright refuses to parse this file at all when both
+# `[tool.pyright]` and `[tool.basedpyright]` are present ("pick one"), which
+# silently discards every setting here - including this one. Declaring both
+# "for safety" is what disabled the config on the first attempt.
+#
+# `ignore`, not `exclude`: exclude only skips DISCOVERY, so a directory-wide run
+# still would not cover an editor asking about one path. `ignore` suppresses the
+# diagnostics themselves.
+[tool.basedpyright]
+ignore = [
+    "state/**",
+    "st_*",
+    "results",
+    "session-results",
+    "observations",
+    "screenshots",
+    "output",
+    "out",
+    ".venv",
+]
+
+[tool.ruff.lint]
+# F821 = undefined names (real latent bugs, often hidden by deferred
+#        annotations); E9 = parse/runtime errors; W291/W292/W293 =
+#        trailing-whitespace and final-newline hygiene.
+select = ["F821", "E9", "W291", "W292", "W293"]

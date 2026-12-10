@@ -1,0 +1,14 @@
+{
+  "case_id": "syn_icon_grid_two_rows",
+  "category": "icon_only",
+  "display_generation": 1,
+  "frame_sha256": "3f89d119f233775afe5ee55e9ed3733fa168ba00730944e5e290da2adc434f56",
+  "notes": "Two-row icon grid, no text; goal is the trash icon. The shipped template covers the search distractor only.",
+  "scale": 1.0,
+  "schema": "vt.visual_benchmark.meta/1",
+  "source": {
+    "generator": "build_corpus.py",
+    "type": "synthetic"
+  },
+  "theme": "light"
+}

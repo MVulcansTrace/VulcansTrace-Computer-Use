@@ -1,0 +1,69 @@
+{
+  "case_id": "syn_icon_only_muted",
+  "expectation": "hit",
+  "fallback_population": true,
+  "goal": "icon_play",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 16,
+        "top": 36,
+        "width": 48
+      },
+      "description": "play muted toolbar icon",
+      "id": "icon_play",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 80,
+        "top": 36,
+        "width": 48
+      },
+      "description": "folder muted toolbar icon",
+      "id": "icon_folder",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 144,
+        "top": 36,
+        "width": 48
+      },
+      "description": "gear muted toolbar icon",
+      "id": "icon_gear",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 208,
+        "top": 36,
+        "width": 48
+      },
+      "description": "star muted toolbar icon",
+      "id": "icon_star",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 272,
+        "top": 36,
+        "width": 48
+      },
+      "description": "trash muted toolbar icon",
+      "id": "icon_trash",
+      "kind": "icon_button"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

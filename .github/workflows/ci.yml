@@ -1,0 +1,39 @@
+# The fast lane on every push to main and every pull request.
+#
+# The steps are the install procedure in docs/INSTALL_REQUIREMENTS.md, from a
+# fresh checkout. The fast lane runs scripts/check_status.py first, then its
+# tests on a session bus the runner starts for them.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  fast:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: System packages
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y build-essential python3-venv python3-gi \
+            gir1.2-gtk-4.0 python3-pyatspi at-spi2-core dbus xdotool \
+            x11-utils x11-apps libx11-6 libxext6
+
+      - name: Virtual environment, dependencies, native helpers
+        run: |
+          python3 -m venv --system-site-packages .venv
+          .venv/bin/pip install --upgrade pip wheel "setuptools>=70.1"
+          .venv/bin/pip install -r requirements.txt
+          .venv/bin/python setup.py build_ext --inplace
+          .venv/bin/pip install -e .
+
+      - name: Fast lane
+        run: ./scripts/run_test_pyramid.sh fast

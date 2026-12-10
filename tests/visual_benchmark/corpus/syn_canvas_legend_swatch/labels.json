@@ -1,0 +1,105 @@
+{
+  "case_id": "syn_canvas_legend_swatch",
+  "expectation": "hit",
+  "fallback_population": true,
+  "goal": "swatch_high",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 28,
+        "left": 40,
+        "top": 40,
+        "width": 28
+      },
+      "description": "Critical severity legend swatch",
+      "id": "swatch_critical",
+      "kind": "legend_swatch"
+    },
+    {
+      "actionable": false,
+      "bbox": {
+        "height": 24,
+        "left": 84,
+        "top": 44,
+        "width": 90
+      },
+      "description": "",
+      "id": "label_critical",
+      "kind": "legend_label"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 28,
+        "left": 40,
+        "top": 100,
+        "width": 28
+      },
+      "description": "High severity legend swatch",
+      "id": "swatch_high",
+      "kind": "legend_swatch"
+    },
+    {
+      "actionable": false,
+      "bbox": {
+        "height": 24,
+        "left": 84,
+        "top": 104,
+        "width": 90
+      },
+      "description": "",
+      "id": "label_high",
+      "kind": "legend_label"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 28,
+        "left": 40,
+        "top": 160,
+        "width": 28
+      },
+      "description": "Medium severity legend swatch",
+      "id": "swatch_medium",
+      "kind": "legend_swatch"
+    },
+    {
+      "actionable": false,
+      "bbox": {
+        "height": 24,
+        "left": 84,
+        "top": 164,
+        "width": 90
+      },
+      "description": "",
+      "id": "label_medium",
+      "kind": "legend_label"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 28,
+        "left": 40,
+        "top": 220,
+        "width": 28
+      },
+      "description": "Low severity legend swatch",
+      "id": "swatch_low",
+      "kind": "legend_swatch"
+    },
+    {
+      "actionable": false,
+      "bbox": {
+        "height": 24,
+        "left": 84,
+        "top": 224,
+        "width": 90
+      },
+      "description": "",
+      "id": "label_low",
+      "kind": "legend_label"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

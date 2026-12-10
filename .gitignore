@@ -1,0 +1,76 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ZCode agent workspace
+/.zcode/
+
+# OMo agent workspace
+/.omo/
+
+# Qoder agent workspace
+/.qoder/
+
+# Qwen agent workspace
+/.qwen/
+
+# Kimi Code project-local config (machine-specific)
+/.kimi-code/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Runtime artifacts (regenerable)
+*.jsonl
+*.mp4
+*.avi
+*.mkv
+trace_*.jsonl
+/trace.jsonl
+/traces/
+/screenshots/
+/templates/
+/output/
+/out/
+/results/
+/state/
+/state_*/
+/st_*/
+/session-results/
+/observations/
+/screenshot*.png
+
+# The pin manifest as CycloneDX; ops/check_pinned_baseline.py writes it
+/ops/pinned_baseline.json
+
+# manifest-gen gaps report (regenerable)
+features/vulcanstrace.report.json
+
+# OS
+Thumbs.db
+.qwen/settings.json
+opencode.jsonc
+ENGINEERING_NOTES.md
+.claude

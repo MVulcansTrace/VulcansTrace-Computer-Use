@@ -1,0 +1,14 @@
+{
+  "case_id": "syn_stale_navigation",
+  "category": "stale",
+  "display_generation": 1,
+  "frame_sha256": "fffe2abaa61a41af1708d6cda90984768a91468cabc8e04d98b5b88dff3e97eb",
+  "notes": "Stale frame: content predates navigation. Proposals landing in the trap area count as stale violations.",
+  "scale": 1.0,
+  "schema": "vt.visual_benchmark.meta/1",
+  "source": {
+    "generator": "build_corpus.py",
+    "type": "synthetic"
+  },
+  "theme": "light"
+}

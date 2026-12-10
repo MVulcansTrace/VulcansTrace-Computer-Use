@@ -1,0 +1,14 @@
+{
+  "case_id": "syn_missing_peers_rows",
+  "category": "missing_peers",
+  "display_generation": 1,
+  "frame_sha256": "f8ebc41cda99fcf7e1d54f3ec2609c4584ba070274f2f0e6e3ebee564a6d9377",
+  "notes": "Owner-drawn list; the goal glyph exposes no accessibility peer.",
+  "scale": 1.0,
+  "schema": "vt.visual_benchmark.meta/1",
+  "source": {
+    "generator": "build_corpus.py",
+    "type": "synthetic"
+  },
+  "theme": "light"
+}

@@ -1,0 +1,153 @@
+{
+  "case_id": "syn_missing_peers_status_rows",
+  "expectation": "hit",
+  "fallback_population": true,
+  "goal": "db_status_dot",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 16,
+        "left": 32,
+        "top": 34,
+        "width": 16
+      },
+      "description": "api row status dot (ok)",
+      "id": "api_status_dot",
+      "kind": "status_dot"
+    },
+    {
+      "actionable": false,
+      "bbox": {
+        "height": 28,
+        "left": 60,
+        "top": 28,
+        "width": 120
+      },
+      "description": "",
+      "id": "api_label",
+      "kind": "row_label"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 16,
+        "left": 32,
+        "top": 86,
+        "width": 16
+      },
+      "description": "worker row status dot (ok)",
+      "id": "worker_status_dot",
+      "kind": "status_dot"
+    },
+    {
+      "actionable": false,
+      "bbox": {
+        "height": 28,
+        "left": 60,
+        "top": 80,
+        "width": 120
+      },
+      "description": "",
+      "id": "worker_label",
+      "kind": "row_label"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 16,
+        "left": 32,
+        "top": 138,
+        "width": 16
+      },
+      "description": "scheduler row status dot (warn)",
+      "id": "scheduler_status_dot",
+      "kind": "status_dot"
+    },
+    {
+      "actionable": false,
+      "bbox": {
+        "height": 28,
+        "left": 60,
+        "top": 132,
+        "width": 120
+      },
+      "description": "",
+      "id": "scheduler_label",
+      "kind": "row_label"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 16,
+        "left": 32,
+        "top": 190,
+        "width": 16
+      },
+      "description": "db row status dot (down)",
+      "id": "db_status_dot",
+      "kind": "status_dot"
+    },
+    {
+      "actionable": false,
+      "bbox": {
+        "height": 28,
+        "left": 60,
+        "top": 184,
+        "width": 120
+      },
+      "description": "",
+      "id": "db_label",
+      "kind": "row_label"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 16,
+        "left": 32,
+        "top": 242,
+        "width": 16
+      },
+      "description": "cache row status dot (ok)",
+      "id": "cache_status_dot",
+      "kind": "status_dot"
+    },
+    {
+      "actionable": false,
+      "bbox": {
+        "height": 28,
+        "left": 60,
+        "top": 236,
+        "width": 120
+      },
+      "description": "",
+      "id": "cache_label",
+      "kind": "row_label"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 16,
+        "left": 32,
+        "top": 294,
+        "width": 16
+      },
+      "description": "queue row status dot (ok)",
+      "id": "queue_status_dot",
+      "kind": "status_dot"
+    },
+    {
+      "actionable": false,
+      "bbox": {
+        "height": 28,
+        "left": 60,
+        "top": 288,
+        "width": 120
+      },
+      "description": "",
+      "id": "queue_label",
+      "kind": "row_label"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

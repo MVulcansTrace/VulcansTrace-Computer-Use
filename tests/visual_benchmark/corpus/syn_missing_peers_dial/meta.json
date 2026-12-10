@@ -1,0 +1,14 @@
+{
+  "case_id": "syn_missing_peers_dial",
+  "category": "missing_peers",
+  "display_generation": 1,
+  "frame_sha256": "739461695c317a4308141f8e3b010b8a39c6dff2c1e23742a94bcf9e046a72b2",
+  "notes": "Custom gauge widget; goal is the drawn Apply button.",
+  "scale": 1.0,
+  "schema": "vt.visual_benchmark.meta/1",
+  "source": {
+    "generator": "build_corpus.py",
+    "type": "synthetic"
+  },
+  "theme": "light"
+}

@@ -1,0 +1,152 @@
+{
+  "case_id": "live_schedule_modal",
+  "expectation": "hit",
+  "goal": "save",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 18,
+        "left": 234,
+        "top": 622,
+        "width": 78
+      },
+      "description": "Save, clipped by frame bottom",
+      "id": "save",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 18,
+        "left": 322,
+        "top": 622,
+        "width": 80
+      },
+      "description": "Cancel, clipped by frame bottom",
+      "id": "cancel",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 16,
+        "top": 38,
+        "width": 388
+      },
+      "description": "",
+      "id": "name_edit",
+      "kind": "text_edit"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 30,
+        "left": 22,
+        "top": 118,
+        "width": 110
+      },
+      "description": "",
+      "id": "intent_dropdown",
+      "kind": "dropdown"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 16,
+        "top": 184,
+        "width": 388
+      },
+      "description": "",
+      "id": "cron_edit",
+      "kind": "text_edit"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 32,
+        "left": 22,
+        "top": 262,
+        "width": 136
+      },
+      "description": "",
+      "id": "role_dropdown",
+      "kind": "dropdown"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 46,
+        "left": 16,
+        "top": 332,
+        "width": 388
+      },
+      "description": "",
+      "id": "output_edit",
+      "kind": "text_edit"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 30,
+        "left": 22,
+        "top": 412,
+        "width": 106
+      },
+      "description": "",
+      "id": "channel_dropdown",
+      "kind": "dropdown"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 20,
+        "left": 12,
+        "top": 458,
+        "width": 18
+      },
+      "description": "",
+      "id": "notify_checkbox",
+      "kind": "checkbox"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 20,
+        "left": 228,
+        "top": 458,
+        "width": 18
+      },
+      "description": "",
+      "id": "enabled_checkbox",
+      "kind": "checkbox"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 22,
+        "left": 12,
+        "top": 498,
+        "width": 18
+      },
+      "description": "",
+      "id": "drift_checkbox",
+      "kind": "checkbox"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 20,
+        "left": 12,
+        "top": 538,
+        "width": 18
+      },
+      "description": "",
+      "id": "remediation_checkbox",
+      "kind": "checkbox"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

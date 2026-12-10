@@ -1,0 +1,30 @@
+{
+    "exe": "/usr/bin/gedit",
+    "actions": [
+        {"type": "launch"},
+        {"type": "find_window", "title_re": "gedit|Text Editor"},
+        {
+            "type": "click",
+            "name": "New",
+            "role": "button",
+            "label": "new_document"
+        },
+        {
+            "type": "set_text",
+            "role": "edit",
+            "text_value": "Hello from VulcansTrace-Computer-Use!",
+            "label": "type_content"
+        },
+        {
+            "type": "wait",
+            "seconds": 1.0,
+            "label": "pause"
+        },
+        {
+            "type": "screenshot",
+            "output": "gedit_screenshot.png",
+            "label": "capture"
+        },
+        {"type": "close_window", "label": "request_document_close"}
+    ]
+}

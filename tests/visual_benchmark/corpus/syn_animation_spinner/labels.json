@@ -1,0 +1,32 @@
+{
+  "case_id": "syn_animation_spinner",
+  "expectation": "hit",
+  "goal": "continue",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 250,
+        "top": 330,
+        "width": 140
+      },
+      "description": "",
+      "id": "continue",
+      "kind": "button"
+    },
+    {
+      "actionable": false,
+      "bbox": {
+        "height": 92,
+        "left": 274,
+        "top": 134,
+        "width": 92
+      },
+      "description": "",
+      "id": "spinner",
+      "kind": "transient"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

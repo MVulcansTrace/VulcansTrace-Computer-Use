@@ -1,0 +1,15 @@
+{
+  "case_id": "live_agent_home_dark",
+  "category": "theme",
+  "display_generation": 1,
+  "frame_sha256": "329226a48a508bc67424167c40979eab0603d3fbc8a294910630eb44be771e58",
+  "notes": "Canonical app Agent home (dark), 1800x1100 live capture. Goal is the 'Full audit' suggested-action button.",
+  "scale": 1.0,
+  "schema": "vt.visual_benchmark.meta/1",
+  "source": {
+    "evidence_dir": "results/flake_campaign/navigate_to_each_destination_via_icon_rail/run-002/scenarios/navigate_to_each_destination_via_icon_rail/20260807T180859-dd8fd375/evidence/0000_scenario_navigate_to_each_destination_via_icon_rail_start/screenshot.png",
+    "harvested_utc": "2026-08-09",
+    "type": "live"
+  },
+  "theme": "dark"
+}

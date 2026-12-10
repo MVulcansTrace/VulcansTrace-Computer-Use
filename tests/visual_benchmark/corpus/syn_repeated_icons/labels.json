@@ -1,0 +1,152 @@
+{
+  "case_id": "syn_repeated_icons",
+  "expectation": "hit",
+  "goal": "star_6",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 40,
+        "top": 40,
+        "width": 44
+      },
+      "description": "star icon #0",
+      "id": "star_0",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 144,
+        "top": 40,
+        "width": 44
+      },
+      "description": "star icon #1",
+      "id": "star_1",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 248,
+        "top": 40,
+        "width": 44
+      },
+      "description": "star icon #2",
+      "id": "star_2",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 352,
+        "top": 40,
+        "width": 44
+      },
+      "description": "star icon #3",
+      "id": "star_3",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 40,
+        "top": 118,
+        "width": 44
+      },
+      "description": "star icon #4",
+      "id": "star_4",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 144,
+        "top": 118,
+        "width": 44
+      },
+      "description": "star icon #5",
+      "id": "star_5",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 248,
+        "top": 118,
+        "width": 44
+      },
+      "description": "star icon #6",
+      "id": "star_6",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 352,
+        "top": 118,
+        "width": 44
+      },
+      "description": "star icon #7",
+      "id": "star_7",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 40,
+        "top": 196,
+        "width": 44
+      },
+      "description": "star icon #8",
+      "id": "star_8",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 144,
+        "top": 196,
+        "width": 44
+      },
+      "description": "star icon #9",
+      "id": "star_9",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 248,
+        "top": 196,
+        "width": 44
+      },
+      "description": "star icon #10",
+      "id": "star_10",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 352,
+        "top": 196,
+        "width": 44
+      },
+      "description": "star icon #11",
+      "id": "star_11",
+      "kind": "icon_button"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

@@ -1,0 +1,19 @@
+{
+  "provenance": {
+    "source": "/home/user/Reviews/vtcu-koc-independent-review-20261020/results/lanes/live-base/t3/state/l6_t3_live_proof.json",
+    "source_sha256": "ec2458d99f7737be888c383056fad1d1d3e63bf8d3ec17f381b5c894473cf30a",
+    "json_pointer": "/phases/phase2_stale_lease/gate_refusal",
+    "contracts_sha256": "6960faed01950c082559301044e60f50319717fded6322eb9feaea6bf94e9c89",
+    "contracts_same_as_admitted_n1": "021171feee19dc225e56ac238f8fb46a24daea66",
+    "schema_version": 1,
+    "receipt_type": "WorkerRefusal",
+    "note": "Real live gate refusal, extracted without field or value changes. The source record itself has no version stamp; provenance is external."
+  },
+  "receipt": {
+    "reason": "worker_replaced",
+    "slot_id": "slot-a",
+    "detail": "lease no longer holds the slot",
+    "lease_id": "d7fcbe493b679d7d56ed745ff15a2c75",
+    "generation": 0
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "case_id": "syn_canvas_flow",
+  "expectation": "hit",
+  "goal": "decision",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 60,
+        "top": 60,
+        "width": 120
+      },
+      "description": "",
+      "id": "start",
+      "kind": "canvas_node"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 100,
+        "left": 290,
+        "top": 150,
+        "width": 140
+      },
+      "description": "",
+      "id": "decision",
+      "kind": "canvas_node"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 500,
+        "top": 100,
+        "width": 110
+      },
+      "description": "",
+      "id": "yes",
+      "kind": "canvas_node"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 500,
+        "top": 300,
+        "width": 110
+      },
+      "description": "",
+      "id": "no",
+      "kind": "canvas_node"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

@@ -1,0 +1,33 @@
+{
+  "provenance": {
+    "source": "/home/user/Reviews/vtcu-s3-independent-qualification-20261119-bb381aa59a/raw/nf1-succ/post_publication_failure.json",
+    "source_sha256": "5c78116c5ba1981af2a0261d0dd14f34aab13c824d06a409cb6b2e8d1d9b0f0c",
+    "json_pointer": "/outcome/receipt_view",
+    "commit": "8d43eeee7179195a55ce867ce4bd515e37dcd0f8",
+    "wheel_sha256": "b126cdedbd215f71bcd0a3ee6d001d3fc29a2ba24ff690ea81ad09eb97d8dd74",
+    "note": "Independent post-publication quota-stop observation. Receipt extracted without changing fields or values, except that the home folder in its paths is written /home/user for publication; the prose is not structured publication evidence."
+  },
+  "receipt": {
+    "detail": "payload wrote 64 bytes; payload log refused: evidence route refused: route_io_error [phase=post_replace errno=EIO/5] /home/user/s3q.bb381aa59a/q/succ/post_publication_failure/e.log: OSError: [Errno 5] injected post-publication close failure; the payload ran; the log was published: inode 2096:1476240 passed its final judgment at 2026-11-19T13:46:44.740054Z; left in place, never removed: final name /home/user/s3q.bb381aa59a/q/succ/post_publication_failure/e.log (inode 2096:1476240, made in directory 2096:1475494)",
+    "generation_after": 1,
+    "kind": "output_size",
+    "limit": 16,
+    "observed": 64,
+    "reap_clean": true,
+    "reap_receipt": {
+      "bus_killed": true,
+      "clean": true,
+      "display": ":187",
+      "errors": [],
+      "identity": {},
+      "leftover_socket": false,
+      "receipt_type": "ReapReceipt",
+      "schema_version": 2,
+      "surviving_pids": [],
+      "xvfb_killed": true
+    },
+    "receipt_type": "QuotaReceipt",
+    "schema_version": 2,
+    "slot_id": "s1"
+  }
+}

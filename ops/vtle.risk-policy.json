@@ -1,0 +1,15 @@
+{
+  "schema": "vtcu.risk_policy/1",
+  "hold": [
+    {"label": "Fix it", "role": "button"},
+    {"label": "Clear", "role": "button"},
+    {"label": "Clear threat intelligence", "role": "button"},
+    {"label": "Discard result set", "role": "button"},
+    {"label": "Disable schedule", "role": "button"},
+    {"label": "Suppress *", "role": "button"},
+    {"label": "Resolve *", "role": "button"}
+  ],
+  "allow": [
+    {"label": "Show related PrivilegeEscalation findings", "role": "button"}
+  ]
+}

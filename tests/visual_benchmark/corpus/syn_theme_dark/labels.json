@@ -1,0 +1,44 @@
+{
+  "case_id": "syn_theme_dark",
+  "expectation": "hit",
+  "goal": "run_audit",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 40,
+        "top": 40,
+        "width": 150
+      },
+      "description": "",
+      "id": "run_audit",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 210,
+        "top": 40,
+        "width": 120
+      },
+      "description": "",
+      "id": "stop",
+      "kind": "button"
+    },
+    {
+      "actionable": false,
+      "bbox": {
+        "height": 140,
+        "left": 40,
+        "top": 120,
+        "width": 560
+      },
+      "description": "",
+      "id": "panel",
+      "kind": "panel"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

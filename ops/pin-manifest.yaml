@@ -1,0 +1,255 @@
+# Pinned baseline
+#
+# Canonical pin list for every host-side variable that affects the
+# navigation-quality metrics. This file is the target of record.
+#
+# The live probe (ops/check_pinned_baseline.py) reads this file and
+# audits the host against it. The SBOM (ops/pinned_baseline.json) is
+# this file's pins as CycloneDX; the probe writes it and git ignores it.
+#
+# To bump a pin:
+#   1. Edit this file.
+#   2. Re-run ops/check_pinned_baseline.py.
+#   3. Run tests/ops/test_pinned_baseline.py.
+#   4. Record the bump in the root CHANGELOG.md under "Pin baseline".
+
+manifest_version: 1
+manifest_id: vtcu-pinned-baseline-2026-11-11
+captured_at: 2026-11-11
+captured_on_host: "ubuntu-base-26.04.1-amd64 rootfs provisioned by ops/bootstrap.sh at ba4b6f5b (cell ref-capture-ba4b6f5b, 2026-11-11)"
+
+# --- OS ---------------------------------------------------------------
+# Informational: the probe audits none of these four lines. `kernel` is
+# the kernel under the reference environment (a root filesystem on the
+# registered WSL2 host), not a property of Ubuntu 26.04.1.
+os:
+  distribution: Ubuntu
+  version: "26.04"
+  codename: resolute
+  pretty_name: "Ubuntu 26.04.1 LTS"
+  kernel: "6.18.58.1-microsoft-standard-WSL2"
+  glibc: "2.43-2ubuntu2.4"
+
+# --- .NET chain -------------------------------------------------------
+# The test subject's global.json pins `10.0.100` with rollForward
+# latestFeature. The pin target is the entire 10.0.1xx feature band.
+# When the SDK moves to 10.0.200+, this record is a hard-pin break.
+dotnet:
+  sdk_floor: "10.0.100"
+  sdk_feature_band: "10.0.1xx"
+  sdk_installed: "10.0.115"
+  runtime_id: "Microsoft.NETCore.App"
+  runtime_installed: "10.0.15"
+  aspnetcore_runtime_id: "Microsoft.AspNetCore.App"
+  aspnetcore_runtime_installed: "10.0.15"
+  global_json_path: "~/Projects/VulcansTrace_Linux_Edition/global.json"
+
+# --- Test subject -----------------------------------------------------
+# The probe verifies the SHA matches and the
+# Avalonia pins in the .csproj files are 12.0.5.
+test_subject:
+  repo: "~/Projects/VulcansTrace_Linux_Edition"
+  # The runs against this application depend on what this commit has: the
+  # test seeders for the findings and policy grids, the selection read
+  # before navigation in Verify and Investigate, the discard confirmation
+  # page, the machine-mode refusal peer, DataGrid and chat text exposed over
+  # AT-SPI as rendered text, the dispatcher clock fix (without it an idle
+  # application busy-loops and AT-SPI walks are 5-15x slower), and the
+  # Findings and Timeline empty states that open the Agent page.
+  # a7191f87 (2026-12-09) changes only the README and its demo GIFs from
+  # 725adcae (2026-12-07), the commit these runs were made on.
+  pin_sha: "a7191f8731276f687f3cb16950fd4005f4418808"
+  pin_date: "2026-12-09"
+  avalonia_version: "12.0.5"
+  avalonia_packages:
+    - "Avalonia"
+    - "Avalonia.Desktop"
+    - "Avalonia.Themes.Fluent"
+    - "Avalonia.Fonts.Inter"
+    - "Avalonia.Headless.XUnit"
+    - "Avalonia.FreeDesktop.AtSpi"
+
+# --- Python -----------------------------------------------------------
+python:
+  interpreter: python3.14
+  interpreter_version: "3.14.4"
+  venv_path: ".venv"
+
+# --- OS packages (driver-relevant subset) -----------------------------
+# These are the packages whose version drift affects the driver.
+# The probe checks each one against the host's installed version.
+# Adding a package here means: every downstream task depends on it.
+packages:
+
+  # X11 client libs — the driver chain talks through these.
+  - {name: "libx11-6", version: "2:1.8.13-1ubuntu0.1", category: "x11"}
+  - {name: "libx11-data", version: "2:1.8.13-1ubuntu0.1", category: "x11"}
+  - {name: "libx11-xcb1", version: "2:1.8.13-1ubuntu0.1", category: "x11"}
+  - {name: "libxcb1", version: "1.17.0-2ubuntu1", category: "x11"}
+  - {name: "libxcb-composite0", version: "1.17.0-2ubuntu1", category: "x11"}
+  - {name: "libxcb-cursor0", version: "0.1.6-1", category: "x11"}
+  - {name: "libxcb-damage0", version: "1.17.0-2ubuntu1", category: "x11"}
+  - {name: "libxcb-dri3-0", version: "1.17.0-2ubuntu1", category: "x11"}
+  - {name: "libxcb-glx0", version: "1.17.0-2ubuntu1", category: "x11"}
+  - {name: "libxcb-icccm4", version: "0.4.2-1build1", category: "x11"}
+  - {name: "libxcb-image0", version: "0.4.0-2build2", category: "x11"}
+  - {name: "libxcb-keysyms1", version: "0.4.1-1build1", category: "x11"}
+  - {name: "libxcb-present0", version: "1.17.0-2ubuntu1", category: "x11"}
+  - {name: "libxcb-randr0", version: "1.17.0-2ubuntu1", category: "x11"}
+  - {name: "libxcb-render-util0", version: "0.3.10-1build1", category: "x11"}
+  - {name: "libxcb-render0", version: "1.17.0-2ubuntu1", category: "x11"}
+  - {name: "libxcb-res0", version: "1.17.0-2ubuntu1", category: "x11"}
+  - {name: "libxcb-shape0", version: "1.17.0-2ubuntu1", category: "x11"}
+  - {name: "libxcb-shm0", version: "1.17.0-2ubuntu1", category: "x11"}
+  - {name: "libxcb-sync1", version: "1.17.0-2ubuntu1", category: "x11"}
+  - {name: "libxcb-util1", version: "0.4.1-1build1", category: "x11"}
+  - {name: "libxcb-xfixes0", version: "1.17.0-2ubuntu1", category: "x11"}
+  - {name: "libxcb-xinerama0", version: "1.17.0-2ubuntu1", category: "x11"}
+  - {name: "libxcb-xinput0", version: "1.17.0-2ubuntu1", category: "x11"}
+  - {name: "libxcb-xkb1", version: "1.17.0-2ubuntu1", category: "x11"}
+  - {name: "libxcb-xv0", version: "1.17.0-2ubuntu1", category: "x11"}
+  - {name: "libxext6", version: "2:1.3.4-1build3", category: "x11"}
+  - {name: "libxfixes3", version: "1:6.0.0-2build2", category: "x11"}
+  - {name: "libxi6", version: "2:1.8.2-2", category: "x11"}
+  - {name: "libxinerama1", version: "2:1.1.4-3build2", category: "x11"}
+  - {name: "libxdamage1", version: "1:1.1.7-1", category: "x11"}
+  - {name: "libxrandr2", version: "2:1.5.4-1build1", category: "x11"}
+  - {name: "libxrender1", version: "1:0.9.12-1build1", category: "x11"}
+  - {name: "libxshmfence1", version: "1.3.3-1build1", category: "x11"}
+  - {name: "libxss1", version: "1:1.2.3-1build4", category: "x11"}
+  - {name: "libxtst6", version: "2:1.2.5-1ubuntu0.1", category: "x11"}
+  - {name: "libxcursor1", version: "1:1.2.3-1build1", category: "x11"}
+  - {name: "libxxf86vm1", version: "1:1.1.4-2", category: "x11"}
+  - {name: "libxfont2", version: "1:2.0.6-2ubuntu0.2", category: "x11"}
+  - {name: "libxau6", version: "1:1.0.11-1build2", category: "x11"}
+  - {name: "libxdmcp6", version: "1:1.1.5-2", category: "x11"}
+  - {name: "libxkbcommon0", version: "1.13.1-1", category: "x11"}
+  - {name: "libxkbcommon-x11-0", version: "1.13.1-1", category: "x11"}
+
+  # Driver-side tools (xvfb + xdotool + xclip + xrandr + xset).
+  - {name: "xvfb", version: "2:21.1.22-1ubuntu1.3", category: "driver-tools"}
+  - {name: "x11-common", version: "1:7.7+26ubuntu1", category: "driver-tools"}
+  - {name: "xserver-common", version: "2:21.1.22-1ubuntu1.3", category: "driver-tools"}
+  - {name: "x11-apps", version: "7.7+11build4", category: "driver-tools"}
+  - {name: "x11-utils", version: "7.7+7build1", category: "driver-tools"}
+  - {name: "x11-xkb-utils", version: "7.7+9build1", category: "driver-tools"}
+  - {name: "x11-xserver-utils", version: "7.7+11build1", category: "driver-tools"}
+  - {name: "xdotool", version: "1:3.20160805.1-5.1build1", category: "driver-tools"}
+  - {name: "xclip", version: "0.13-4build1", category: "driver-tools"}
+  # `convert`, the second half of the xwd
+  # capture provider (src/platform/factory.py). Never bootstrapped before;
+  # a fresh host had no xwd provider.
+  - {name: "imagemagick", version: "8:7.1.2.18+dfsg1-1", category: "driver-tools"}
+
+  # AT-SPI — bridge target.
+  - {name: "at-spi2-core", version: "2.60.4-0ubuntu0.1", category: "atspi"}
+  - {name: "at-spi2-common", version: "2.60.4-0ubuntu0.1", category: "atspi"}
+  - {name: "libatspi2.0-0t64", version: "2.60.4-0ubuntu0.1", category: "atspi"}
+  - {name: "python3-pyatspi", version: "2.58.1-1", category: "atspi"}
+
+  # D-Bus — bridge transport.
+  - {name: "dbus", version: "1.16.2-2ubuntu4", category: "dbus"}
+  - {name: "dbus-bin", version: "1.16.2-2ubuntu4", category: "dbus"}
+  - {name: "dbus-daemon", version: "1.16.2-2ubuntu4", category: "dbus"}
+  - {name: "dbus-session-bus-common", version: "1.16.2-2ubuntu4", category: "dbus"}
+  - {name: "dbus-system-bus-common", version: "1.16.2-2ubuntu4", category: "dbus"}
+  - {name: "dbus-user-session", version: "1.16.2-2ubuntu4", category: "dbus"}
+  - {name: "dbus-x11", version: "1.16.2-2ubuntu4", category: "dbus"}
+
+  # GLib / GTK / fonts.
+  - {name: "libglib2.0-0t64", version: "2.88.0-1ubuntu0.1", category: "glib"}
+  - {name: "libglib2.0-bin", version: "2.88.0-1ubuntu0.1", category: "glib"}
+  - {name: "libgdk-pixbuf-2.0-0", version: "2.44.5+dfsg-4ubuntu1", category: "glib"}
+  - {name: "libfontconfig1", version: "2.17.1-3ubuntu1", category: "fonts"}
+  - {name: "fontconfig", version: "2.17.1-3ubuntu1", category: "fonts"}
+  - {name: "fontconfig-config", version: "2.17.1-3ubuntu1", category: "fonts"}
+  - {name: "libfreetype6", version: "2.14.2+dfsg-1ubuntu0.2", category: "fonts"}
+  - {name: "libharfbuzz0b", version: "12.3.2-2", category: "fonts"}
+  - {name: "libharfbuzz-icu0", version: "12.3.2-2", category: "fonts"}
+  - {name: "libharfbuzz-gobject0", version: "12.3.2-2", category: "fonts"}
+  - {name: "libpng16-16t64", version: "1.6.57-1ubuntu0.1", category: "fonts"}
+
+  # Drivers (rendering).
+  - {name: "libegl1", version: "1.7.0-3", category: "drivers"}
+  - {name: "libgles2", version: "1.7.0-3", category: "drivers"}
+  - {name: "libgl1", version: "1.7.0-3", category: "drivers"}
+  - {name: "libglx0", version: "1.7.0-3", category: "drivers"}
+  - {name: "libglvnd0", version: "1.7.0-3", category: "drivers"}
+  - {name: "libdrm2", version: "2.4.131-1", category: "drivers"}
+  - {name: "libdrm-amdgpu1", version: "2.4.131-1", category: "drivers"}
+  - {name: "libdrm-intel1", version: "2.4.131-1", category: "drivers"}
+  - {name: "libegl-mesa0", version: "26.0.8-1ubuntu0.3", category: "drivers"}
+  - {name: "libglx-mesa0", version: "26.0.8-1ubuntu0.3", category: "drivers"}
+  - {name: "libgl1-mesa-dri", version: "26.0.8-1ubuntu0.3", category: "drivers"}
+  - {name: "mesa-libgallium", version: "26.0.8-1ubuntu0.3", category: "drivers"}
+  - {name: "libvulkan1", version: "1.4.341.0-1", category: "drivers"}
+
+  # Wayland (transitive — dbus-x11 pulls it).
+  - {name: "libwayland-client0", version: "1.24.0-2", category: "wayland"}
+  - {name: "libwayland-cursor0", version: "1.24.0-2", category: "wayland"}
+  - {name: "libwayland-egl1", version: "1.24.0-2", category: "wayland"}
+  - {name: "libwayland-server0", version: "1.24.0-2", category: "wayland"}
+
+  # xdg-desktop-portal stack (test subject uses Gtk theme).
+  - {name: "xdg-desktop-portal", version: "1.21.1+ds-1ubuntu3.1", category: "portal"}
+  - {name: "xdg-desktop-portal-gtk", version: "1.15.3-2ubuntu1", category: "portal"}
+  - {name: "xdg-desktop-portal-gnome", version: "50.0-0ubuntu1", category: "portal"}
+
+  # Systemd / udev.
+  - {name: "libsystemd0", version: "259.9-0ubuntu0.1", category: "systemd"}
+  - {name: "libsystemd-shared", version: "259.9-0ubuntu0.1", category: "systemd"}
+  - {name: "udev", version: "259.9-0ubuntu0.1", category: "systemd"}
+
+  # Build chain (for any C-extension in driver venv).
+  - {name: "build-essential", version: "12.12ubuntu2.26.04.2", category: "build"}
+  - {name: "gcc-15", version: "15.2.0-16ubuntu1", category: "build"}
+  - {name: "g++-15", version: "15.2.0-16ubuntu1", category: "build"}
+  - {name: "libc6-dev", version: "2.43-2ubuntu2.4", category: "build"}
+  - {name: "zlib1g-dev", version: "1:1.3.dfsg+really1.3.1-1ubuntu3.2", category: "build"}
+  - {name: "libffi-dev", version: "3.5.2-4", category: "build"}
+  - {name: "libexpat1-dev", version: "2.7.4-1ubuntu0.2", category: "build"}
+
+  # Toolchain.
+  - {name: "git", version: "1:2.53.0-1ubuntu1.1", category: "toolchain"}
+  - {name: "curl", version: "8.18.0-1ubuntu2.8", category: "toolchain"}
+  - {name: "wget", version: "1.25.0-2ubuntu4.4", category: "toolchain"}
+  - {name: "ca-certificates", version: "20260816ubuntu0.26.04.2", category: "toolchain"}
+  - {name: "gnupg", version: "2.4.8-4ubuntu3.1", category: "toolchain"}
+  - {name: "apt", version: "3.2.1ubuntu0.1", category: "toolchain"}
+  - {name: "apt-transport-https", version: "3.2.1ubuntu0.1", category: "toolchain"}
+  - {name: "sudo", version: "1.9.17p2-1ubuntu3.2", category: "toolchain"}
+
+  # Python (system side).
+  - {name: "python3.14", version: "3.14.4-1ubuntu0.2", category: "python"}
+  - {name: "python3.14-dev", version: "3.14.4-1ubuntu0.2", category: "python"}
+  - {name: "python3.14-gdbm", version: "3.14.4-1ubuntu0.2", category: "python"}
+  - {name: "python3.14-minimal", version: "3.14.4-1ubuntu0.2", category: "python"}
+  - {name: "python3-dev", version: "3.14.3-0ubuntu2", category: "python"}
+  - {name: "python3", version: "3.14.3-0ubuntu2", category: "python"}
+  - {name: "python3-venv", version: "3.14.3-0ubuntu2", category: "python"}
+  - {name: "python3.14-venv", version: "3.14.4-1ubuntu0.2", category: "python"}
+  - {name: "python3-yaml", version: "6.0.3-1build1", category: "python"}
+  - {name: "python3-dbus", version: "1.4.0-1build2", category: "python"}
+  - {name: "python3-gi", version: "3.56.2-1", category: "python"}
+  - {name: "gir1.2-gtk-4.0", version: "4.22.4+ds-0ubuntu0.1", category: "python"}
+  - {name: "python3-gi-cairo", version: "3.56.2-1", category: "python"}
+  - {name: "python3-cairo", version: "1.27.0-2build2", category: "python"}
+
+  # .NET.
+  - {name: "dotnet-sdk-10.0", version: "10.0.115-0ubuntu1~26.04.1", category: "dotnet"}
+  - {name: "dotnet-runtime-10.0", version: "10.0.15-0ubuntu1~26.04.1", category: "dotnet"}
+  - {name: "aspnetcore-runtime-10.0", version: "10.0.15-0ubuntu1~26.04.1", category: "dotnet"}
+  - {name: "dotnet-host-10.0", version: "10.0.15-0ubuntu1~26.04.1", category: "dotnet"}
+  - {name: "dotnet-hostfxr-10.0", version: "10.0.15-0ubuntu1~26.04.1", category: "dotnet"}
+
+# --- Python deps (driver venv) ---------------------------------------
+# These are the minimum versions the probe asserts. The probe verifies
+# them with `pip show <pkg> | grep Version`.
+python_packages:
+  - {name: "uiautomation", min_version: "2.0.13", category: "tree-access"}
+  - {name: "pywinauto", min_version: "0.6.8", category: "tree-access"}
+  - {name: "mss", min_version: "9.0.1", category: "capture"}
+  - {name: "opencv-python-headless", min_version: "4.8.0", category: "capture"}
+  - {name: "numpy", min_version: "1.24.0", category: "capture"}
+  - {name: "pytest", min_version: "8.0", category: "test"}
+  - {name: "websockets", min_version: "17.0.1", category: "browser"}

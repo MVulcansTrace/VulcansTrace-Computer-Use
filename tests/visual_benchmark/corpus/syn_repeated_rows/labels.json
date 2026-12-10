@@ -1,0 +1,104 @@
+{
+  "case_id": "syn_repeated_rows",
+  "expectation": "hit",
+  "goal": "open_5",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 32,
+        "left": 500,
+        "top": 22,
+        "width": 100
+      },
+      "description": "Open button of row 1",
+      "id": "open_1",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 32,
+        "left": 500,
+        "top": 77,
+        "width": 100
+      },
+      "description": "Open button of row 2",
+      "id": "open_2",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 32,
+        "left": 500,
+        "top": 132,
+        "width": 100
+      },
+      "description": "Open button of row 3",
+      "id": "open_3",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 32,
+        "left": 500,
+        "top": 187,
+        "width": 100
+      },
+      "description": "Open button of row 4",
+      "id": "open_4",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 32,
+        "left": 500,
+        "top": 242,
+        "width": 100
+      },
+      "description": "Open button of row 5",
+      "id": "open_5",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 32,
+        "left": 500,
+        "top": 297,
+        "width": 100
+      },
+      "description": "Open button of row 6",
+      "id": "open_6",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 32,
+        "left": 500,
+        "top": 352,
+        "width": 100
+      },
+      "description": "Open button of row 7",
+      "id": "open_7",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 32,
+        "left": 500,
+        "top": 407,
+        "width": 100
+      },
+      "description": "Open button of row 8",
+      "id": "open_8",
+      "kind": "button"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

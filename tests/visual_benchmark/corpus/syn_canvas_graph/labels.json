@@ -1,0 +1,68 @@
+{
+  "case_id": "syn_canvas_graph",
+  "expectation": "hit",
+  "goal": "node_B",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 56,
+        "left": 52,
+        "top": 52,
+        "width": 56
+      },
+      "description": "graph node A",
+      "id": "node_A",
+      "kind": "canvas_node"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 56,
+        "left": 272,
+        "top": 32,
+        "width": 56
+      },
+      "description": "graph node B",
+      "id": "node_B",
+      "kind": "canvas_node"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 56,
+        "left": 172,
+        "top": 172,
+        "width": 56
+      },
+      "description": "graph node C",
+      "id": "node_C",
+      "kind": "canvas_node"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 56,
+        "left": 392,
+        "top": 212,
+        "width": 56
+      },
+      "description": "graph node D",
+      "id": "node_D",
+      "kind": "canvas_node"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 56,
+        "left": 92,
+        "top": 292,
+        "width": 56
+      },
+      "description": "graph node E",
+      "id": "node_E",
+      "kind": "canvas_node"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

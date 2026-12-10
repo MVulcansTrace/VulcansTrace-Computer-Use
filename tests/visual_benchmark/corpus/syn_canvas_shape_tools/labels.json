@@ -1,0 +1,69 @@
+{
+  "case_id": "syn_canvas_shape_tools",
+  "expectation": "hit",
+  "fallback_population": true,
+  "goal": "tool_ellipse",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 20,
+        "top": 30,
+        "width": 48
+      },
+      "description": "rect shape tool",
+      "id": "tool_rect",
+      "kind": "tool_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 20,
+        "top": 94,
+        "width": 48
+      },
+      "description": "ellipse shape tool",
+      "id": "tool_ellipse",
+      "kind": "tool_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 20,
+        "top": 158,
+        "width": 48
+      },
+      "description": "line shape tool",
+      "id": "tool_line",
+      "kind": "tool_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 20,
+        "top": 222,
+        "width": 48
+      },
+      "description": "polygon shape tool",
+      "id": "tool_polygon",
+      "kind": "tool_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 20,
+        "top": 286,
+        "width": 48
+      },
+      "description": "pencil shape tool",
+      "id": "tool_pencil",
+      "kind": "tool_button"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

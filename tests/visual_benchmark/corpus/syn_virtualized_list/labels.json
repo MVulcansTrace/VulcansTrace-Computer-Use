@@ -1,0 +1,128 @@
+{
+  "case_id": "syn_virtualized_list",
+  "expectation": "hit",
+  "goal": "row_14",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 34,
+        "left": 12,
+        "top": 44,
+        "width": 420
+      },
+      "description": "",
+      "id": "row_10",
+      "kind": "list_row"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 34,
+        "left": 12,
+        "top": 84,
+        "width": 420
+      },
+      "description": "",
+      "id": "row_11",
+      "kind": "list_row"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 34,
+        "left": 12,
+        "top": 124,
+        "width": 420
+      },
+      "description": "",
+      "id": "row_12",
+      "kind": "list_row"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 34,
+        "left": 12,
+        "top": 164,
+        "width": 420
+      },
+      "description": "",
+      "id": "row_13",
+      "kind": "list_row"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 34,
+        "left": 12,
+        "top": 204,
+        "width": 420
+      },
+      "description": "",
+      "id": "row_14",
+      "kind": "list_row"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 34,
+        "left": 12,
+        "top": 244,
+        "width": 420
+      },
+      "description": "",
+      "id": "row_15",
+      "kind": "list_row"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 34,
+        "left": 12,
+        "top": 284,
+        "width": 420
+      },
+      "description": "",
+      "id": "row_16",
+      "kind": "list_row"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 34,
+        "left": 12,
+        "top": 324,
+        "width": 420
+      },
+      "description": "",
+      "id": "row_17",
+      "kind": "list_row"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 34,
+        "left": 12,
+        "top": 364,
+        "width": 420
+      },
+      "description": "",
+      "id": "row_18",
+      "kind": "list_row"
+    },
+    {
+      "actionable": false,
+      "bbox": {
+        "height": 120,
+        "left": 448,
+        "top": 60,
+        "width": 12
+      },
+      "description": "",
+      "id": "scrollbar",
+      "kind": "scrollbar"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

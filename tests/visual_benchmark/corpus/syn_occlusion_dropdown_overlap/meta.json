@@ -1,0 +1,14 @@
+{
+  "case_id": "syn_occlusion_dropdown_overlap",
+  "category": "occlusion",
+  "display_generation": 1,
+  "frame_sha256": "b330dfc678300c6e15b7333d68875feff96b50c243ca8b6d3e537679d3d2e2dc",
+  "notes": "Open dropdown overlapping a form; goal is the highlighted Export menu item.",
+  "scale": 1.0,
+  "schema": "vt.visual_benchmark.meta/1",
+  "source": {
+    "generator": "build_corpus.py",
+    "type": "synthetic"
+  },
+  "theme": "light"
+}

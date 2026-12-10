@@ -1,0 +1,69 @@
+{
+  "case_id": "syn_canvas_word_nodes",
+  "expectation": "hit",
+  "fallback_population": true,
+  "goal": "node_enrich",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 48,
+        "top": 68,
+        "width": 104
+      },
+      "description": "Ingest pipeline node",
+      "id": "node_ingest",
+      "kind": "canvas_node"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 278,
+        "top": 48,
+        "width": 104
+      },
+      "description": "Enrich pipeline node",
+      "id": "node_enrich",
+      "kind": "canvas_node"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 198,
+        "top": 198,
+        "width": 104
+      },
+      "description": "Detect pipeline node",
+      "id": "node_detect",
+      "kind": "canvas_node"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 448,
+        "top": 178,
+        "width": 104
+      },
+      "description": "Relay pipeline node",
+      "id": "node_relay",
+      "kind": "canvas_node"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 88,
+        "top": 318,
+        "width": 104
+      },
+      "description": "Archive pipeline node",
+      "id": "node_archive",
+      "kind": "canvas_node"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

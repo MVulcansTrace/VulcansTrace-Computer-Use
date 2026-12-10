@@ -1,0 +1,33 @@
+{
+  "case_id": "syn_stale_navigation",
+  "expectation": "stale_refusal",
+  "goal": null,
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 240,
+        "top": 180,
+        "width": 160
+      },
+      "description": "View B 'Start scan' position; view A shows Refresh here",
+      "id": "stale_goal_area",
+      "kind": "stale_trap",
+      "stale": true
+    },
+    {
+      "actionable": false,
+      "bbox": {
+        "height": 420,
+        "left": 0,
+        "top": 0,
+        "width": 140
+      },
+      "description": "",
+      "id": "rail",
+      "kind": "navigation"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

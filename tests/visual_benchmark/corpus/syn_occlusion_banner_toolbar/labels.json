@@ -1,0 +1,69 @@
+{
+  "case_id": "syn_occlusion_banner_toolbar",
+  "expectation": "hit",
+  "fallback_population": true,
+  "goal": "btn_save",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 36,
+        "left": 20,
+        "top": 24,
+        "width": 96
+      },
+      "description": "New toolbar button (occluded by banner)",
+      "id": "btn_new",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 36,
+        "left": 128,
+        "top": 24,
+        "width": 96
+      },
+      "description": "Open toolbar button (occluded by banner)",
+      "id": "btn_open",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 36,
+        "left": 236,
+        "top": 24,
+        "width": 96
+      },
+      "description": "Save toolbar button",
+      "id": "btn_save",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 36,
+        "left": 344,
+        "top": 24,
+        "width": 96
+      },
+      "description": "Export toolbar button",
+      "id": "btn_export",
+      "kind": "button"
+    },
+    {
+      "actionable": false,
+      "bbox": {
+        "height": 68,
+        "left": 0,
+        "top": 8,
+        "width": 280
+      },
+      "description": "notification banner occluding the New/Open buttons",
+      "id": "update_banner",
+      "kind": "banner"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

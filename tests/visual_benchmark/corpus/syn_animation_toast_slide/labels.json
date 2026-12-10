@@ -1,0 +1,32 @@
+{
+  "case_id": "syn_animation_toast_slide",
+  "expectation": "hit",
+  "goal": "save",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 60,
+        "top": 340,
+        "width": 120
+      },
+      "description": "",
+      "id": "save",
+      "kind": "button"
+    },
+    {
+      "actionable": false,
+      "bbox": {
+        "height": 56,
+        "left": 200,
+        "top": 20,
+        "width": 260
+      },
+      "description": "",
+      "id": "toast",
+      "kind": "transient"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

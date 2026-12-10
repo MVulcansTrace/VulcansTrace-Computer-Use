@@ -1,0 +1,45 @@
+{
+  "case_id": "syn_low_contrast_smalltext",
+  "expectation": "hit",
+  "fallback_population": true,
+  "goal": "btn_retry",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 34,
+        "left": 24,
+        "top": 60,
+        "width": 100
+      },
+      "description": "Retry button (low contrast, small text)",
+      "id": "btn_retry",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 34,
+        "left": 140,
+        "top": 60,
+        "width": 100
+      },
+      "description": "Ignore button (low contrast, small text)",
+      "id": "btn_ignore",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 34,
+        "left": 256,
+        "top": 60,
+        "width": 100
+      },
+      "description": "Open button (low contrast, small text)",
+      "id": "btn_open",
+      "kind": "button"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

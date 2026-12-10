@@ -1,0 +1,14 @@
+{
+  "case_id": "syn_virtualized_list",
+  "category": "virtualized",
+  "display_generation": 1,
+  "frame_sha256": "f1e8aafd7e8bfa7d59cc2ba91989d63454f89db5e371ae45e2ec2441bfa3d900",
+  "notes": "Virtualized viewport (rows 10-18 of 100); goal is visible Row 14.",
+  "scale": 1.0,
+  "schema": "vt.visual_benchmark.meta/1",
+  "source": {
+    "generator": "build_corpus.py",
+    "type": "synthetic"
+  },
+  "theme": "light"
+}

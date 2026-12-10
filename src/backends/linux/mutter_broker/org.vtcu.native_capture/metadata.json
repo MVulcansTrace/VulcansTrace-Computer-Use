@@ -1,0 +1,7 @@
+{
+    "uuid": "org.vtcu.native_capture",
+    "name": "VTCU Native Capture Broker",
+    "description": "Opt-in exact-window PNG capture broker for the VTCU private GNOME development cell. Retains compositor-native MetaWindow bindings and captures their window actors. No input or AT-SPI authority; no portal or PipeWire stream selection. Requires VTCU_NATIVE_CAPTURE_CELL=1, a private session bus and private temporary directory.",
+    "shell-version": ["50"],
+    "version": 1
+}

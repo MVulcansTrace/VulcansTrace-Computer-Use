@@ -1,0 +1,14 @@
+# Line coverage of the package by the full test lane:
+#   .venv/bin/python -m coverage run -m pytest tests/ -n 0 -q
+#   .venv/bin/python -m coverage combine
+#   .venv/bin/python -m coverage report --sort=cover
+[run]
+source = src
+data_file = state/coverage/.coverage
+relative_files = True
+# Children the tests and the tool start are measured too, when they are
+# started with the `site` module and inherit the environment.
+patch = subprocess
+
+[report]
+skip_empty = True

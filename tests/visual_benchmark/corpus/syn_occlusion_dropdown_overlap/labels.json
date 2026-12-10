@@ -1,0 +1,81 @@
+{
+  "case_id": "syn_occlusion_dropdown_overlap",
+  "expectation": "hit",
+  "fallback_population": true,
+  "goal": "option_export",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 32,
+        "left": 140,
+        "top": 40,
+        "width": 260
+      },
+      "description": "Name form field (partly under the menu)",
+      "id": "form_name_edit",
+      "kind": "text_edit"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 32,
+        "left": 140,
+        "top": 96,
+        "width": 260
+      },
+      "description": "Path form field (partly under the menu)",
+      "id": "form_path_edit",
+      "kind": "text_edit"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 32,
+        "left": 140,
+        "top": 152,
+        "width": 260
+      },
+      "description": "Schedule form field (partly under the menu)",
+      "id": "form_schedule_edit",
+      "kind": "text_edit"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 38,
+        "left": 144,
+        "top": 104,
+        "width": 192
+      },
+      "description": "Profile menu item",
+      "id": "option_profile",
+      "kind": "menu_item"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 38,
+        "left": 144,
+        "top": 146,
+        "width": 192
+      },
+      "description": "Export menu item",
+      "id": "option_export",
+      "kind": "menu_item"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 38,
+        "left": 144,
+        "top": 188,
+        "width": 192
+      },
+      "description": "Share menu item",
+      "id": "option_share",
+      "kind": "menu_item"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

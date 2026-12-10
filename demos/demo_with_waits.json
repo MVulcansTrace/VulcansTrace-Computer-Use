@@ -1,0 +1,53 @@
+{
+    "exe": "C:\\Program Files\\VulcansTrace\\VulcansTrace.exe",
+    "actions": [
+        {"type": "launch"},
+        {"type": "find_window", "title_re": "VulcansTrace"},
+        {
+            "type": "set_text",
+            "automation_id": "txtInput",
+            "text_value": "scan target text here",
+            "label": "type_input"
+        },
+        {
+            "type": "select_combo",
+            "automation_id": "cmbScanMode",
+            "value": "Deep Scan",
+            "label": "select_mode"
+        },
+        {
+            "type": "click",
+            "automation_id": "btnScan",
+            "label": "start_scan",
+            "wait": {
+                "condition": "tree_change",
+                "timeout": 5.0,
+                "poll_interval": 0.3
+            }
+        },
+        {
+            "type": "wait",
+            "seconds": 3,
+            "label": "scan_running"
+        },
+        {
+            "type": "click",
+            "automation_id": "btnResults",
+            "label": "show_results",
+            "wait": [
+                {
+                    "condition": "control_state",
+                    "automation_id": "gridResults",
+                    "expected": {"enabled": true},
+                    "timeout": 10.0
+                }
+            ]
+        },
+        {
+            "type": "screenshot",
+            "output": "results.png",
+            "label": "capture_results"
+        },
+        {"type": "close_app"}
+    ]
+}

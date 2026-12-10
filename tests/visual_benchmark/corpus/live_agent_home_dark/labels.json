@@ -1,0 +1,224 @@
+{
+  "case_id": "live_agent_home_dark",
+  "expectation": "hit",
+  "goal": "full_audit",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 32,
+        "left": 978,
+        "top": 164,
+        "width": 110
+      },
+      "description": "'Full audit' suggested action",
+      "id": "full_audit",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 32,
+        "left": 1103,
+        "top": 164,
+        "width": 132
+      },
+      "description": "",
+      "id": "analyze_log",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 32,
+        "left": 1251,
+        "top": 164,
+        "width": 179
+      },
+      "description": "",
+      "id": "investigate_target",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 32,
+        "left": 1370,
+        "top": 92,
+        "width": 62
+      },
+      "description": "",
+      "id": "share",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 39,
+        "left": 1364,
+        "top": 983,
+        "width": 68
+      },
+      "description": "",
+      "id": "chat_submit",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 41,
+        "left": 262,
+        "top": 983,
+        "width": 588
+      },
+      "description": "",
+      "id": "composer",
+      "kind": "text_edit"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 39,
+        "left": 870,
+        "top": 983,
+        "width": 71
+      },
+      "description": "",
+      "id": "checks_dropdown",
+      "kind": "dropdown"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 53,
+        "left": 965,
+        "top": 976,
+        "width": 273
+      },
+      "description": "",
+      "id": "scan_profile_dropdown",
+      "kind": "dropdown"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 39,
+        "left": 1256,
+        "top": 983,
+        "width": 87
+      },
+      "description": "",
+      "id": "commands",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 49,
+        "left": 18,
+        "top": 72,
+        "width": 211
+      },
+      "description": "",
+      "id": "rail_agent",
+      "kind": "nav_item"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 34,
+        "left": 18,
+        "top": 133,
+        "width": 211
+      },
+      "description": "",
+      "id": "rail_investigations",
+      "kind": "nav_item"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 34,
+        "left": 18,
+        "top": 181,
+        "width": 211
+      },
+      "description": "",
+      "id": "rail_policy",
+      "kind": "nav_item"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 34,
+        "left": 18,
+        "top": 232,
+        "width": 211
+      },
+      "description": "",
+      "id": "rail_operations",
+      "kind": "nav_item"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 34,
+        "left": 18,
+        "top": 282,
+        "width": 211
+      },
+      "description": "",
+      "id": "rail_system",
+      "kind": "nav_item"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 28,
+        "left": 1473,
+        "top": 87,
+        "width": 78
+      },
+      "description": "",
+      "id": "tab_context",
+      "kind": "tab"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 28,
+        "left": 1582,
+        "top": 87,
+        "width": 96
+      },
+      "description": "",
+      "id": "tab_evidence",
+      "kind": "tab"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 28,
+        "left": 1708,
+        "top": 87,
+        "width": 55
+      },
+      "description": "",
+      "id": "tab_runs",
+      "kind": "tab"
+    },
+    {
+      "actionable": false,
+      "bbox": {
+        "height": 40,
+        "left": 10,
+        "top": 10,
+        "width": 700
+      },
+      "description": "summary chip row",
+      "id": "status_chips",
+      "kind": "status"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

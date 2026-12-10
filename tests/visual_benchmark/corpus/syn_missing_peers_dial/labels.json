@@ -1,0 +1,32 @@
+{
+  "case_id": "syn_missing_peers_dial",
+  "expectation": "hit",
+  "goal": "apply",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 180,
+        "left": 70,
+        "top": 70,
+        "width": 180
+      },
+      "description": "",
+      "id": "dial",
+      "kind": "owner_drawn_dial"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 44,
+        "left": 320,
+        "top": 260,
+        "width": 120
+      },
+      "description": "",
+      "id": "apply",
+      "kind": "owner_drawn_button"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

@@ -1,0 +1,152 @@
+{
+  "case_id": "syn_missing_peers_rows",
+  "expectation": "hit",
+  "goal": "row_4_glyph",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 20,
+        "left": 28,
+        "top": 34,
+        "width": 20
+      },
+      "description": "row 1 owner-drawn glyph",
+      "id": "row_1_glyph",
+      "kind": "owner_drawn_check"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 16,
+        "top": 20,
+        "width": 448
+      },
+      "description": "row 1 (no a11y peer)",
+      "id": "row_1",
+      "kind": "owner_drawn_row"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 20,
+        "left": 28,
+        "top": 90,
+        "width": 20
+      },
+      "description": "row 2 owner-drawn glyph",
+      "id": "row_2_glyph",
+      "kind": "owner_drawn_check"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 16,
+        "top": 76,
+        "width": 448
+      },
+      "description": "row 2 (no a11y peer)",
+      "id": "row_2",
+      "kind": "owner_drawn_row"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 20,
+        "left": 28,
+        "top": 146,
+        "width": 20
+      },
+      "description": "row 3 owner-drawn glyph",
+      "id": "row_3_glyph",
+      "kind": "owner_drawn_check"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 16,
+        "top": 132,
+        "width": 448
+      },
+      "description": "row 3 (no a11y peer)",
+      "id": "row_3",
+      "kind": "owner_drawn_row"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 20,
+        "left": 28,
+        "top": 202,
+        "width": 20
+      },
+      "description": "row 4 owner-drawn glyph",
+      "id": "row_4_glyph",
+      "kind": "owner_drawn_check"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 16,
+        "top": 188,
+        "width": 448
+      },
+      "description": "row 4 (no a11y peer)",
+      "id": "row_4",
+      "kind": "owner_drawn_row"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 20,
+        "left": 28,
+        "top": 258,
+        "width": 20
+      },
+      "description": "row 5 owner-drawn glyph",
+      "id": "row_5_glyph",
+      "kind": "owner_drawn_check"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 16,
+        "top": 244,
+        "width": 448
+      },
+      "description": "row 5 (no a11y peer)",
+      "id": "row_5",
+      "kind": "owner_drawn_row"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 20,
+        "left": 28,
+        "top": 314,
+        "width": 20
+      },
+      "description": "row 6 owner-drawn glyph",
+      "id": "row_6_glyph",
+      "kind": "owner_drawn_check"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 16,
+        "top": 300,
+        "width": 448
+      },
+      "description": "row 6 (no a11y peer)",
+      "id": "row_6",
+      "kind": "owner_drawn_row"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

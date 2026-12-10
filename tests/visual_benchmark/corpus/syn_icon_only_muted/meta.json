@@ -1,0 +1,14 @@
+{
+  "case_id": "syn_icon_only_muted",
+  "category": "icon_only",
+  "display_generation": 1,
+  "frame_sha256": "6dea9b6bc97c42cb2ef0c48048cb4ee5dd6aba97698d7da3ceddc5838584d03e",
+  "notes": "Icon strip at near-monochrome contrast (grey glyphs on grey); goal is the play icon. Detection headroom, no text.",
+  "scale": 1.0,
+  "schema": "vt.visual_benchmark.meta/1",
+  "source": {
+    "generator": "build_corpus.py",
+    "type": "synthetic"
+  },
+  "theme": "muted"
+}

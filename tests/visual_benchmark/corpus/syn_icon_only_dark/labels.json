@@ -1,0 +1,68 @@
+{
+  "case_id": "syn_icon_only_dark",
+  "expectation": "hit",
+  "goal": "icon_star",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 16,
+        "top": 36,
+        "width": 48
+      },
+      "description": "play toolbar icon",
+      "id": "icon_play",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 80,
+        "top": 36,
+        "width": 48
+      },
+      "description": "star toolbar icon",
+      "id": "icon_star",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 144,
+        "top": 36,
+        "width": 48
+      },
+      "description": "search toolbar icon",
+      "id": "icon_search",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 208,
+        "top": 36,
+        "width": 48
+      },
+      "description": "folder toolbar icon",
+      "id": "icon_folder",
+      "kind": "icon_button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 48,
+        "left": 272,
+        "top": 36,
+        "width": 48
+      },
+      "description": "gear toolbar icon",
+      "id": "icon_gear",
+      "kind": "icon_button"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

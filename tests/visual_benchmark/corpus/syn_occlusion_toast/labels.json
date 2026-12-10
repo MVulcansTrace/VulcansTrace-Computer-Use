@@ -1,0 +1,44 @@
+{
+  "case_id": "syn_occlusion_toast",
+  "expectation": "hit",
+  "goal": "refresh",
+  "regions": [
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 40,
+        "left": 40,
+        "top": 30,
+        "width": 130
+      },
+      "description": "",
+      "id": "refresh",
+      "kind": "button"
+    },
+    {
+      "actionable": true,
+      "bbox": {
+        "height": 40,
+        "left": 470,
+        "top": 30,
+        "width": 130
+      },
+      "description": "partly covered by toast",
+      "id": "settings",
+      "kind": "button"
+    },
+    {
+      "actionable": false,
+      "bbox": {
+        "height": 70,
+        "left": 400,
+        "top": 20,
+        "width": 220
+      },
+      "description": "",
+      "id": "toast",
+      "kind": "overlay"
+    }
+  ],
+  "schema": "vt.visual_benchmark.labels/1"
+}

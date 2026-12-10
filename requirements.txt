@@ -1,0 +1,37 @@
+# Pinned Python dependencies — Phase 0 / Task #2
+#
+# These are the exact versions the pinned baseline expects. The pin
+# manifest (ops/pin-manifest.yaml) records the minimum versions; this
+# file is the exact install target. Drift means the bootstrap script
+# (ops/bootstrap.sh) or the probe (ops/check_pinned_baseline.py) will
+# flag it.
+#
+# To bump a pin:
+#   1. Edit this file.
+#   2. Update ops/pin-manifest.yaml `python_packages[*].min_version`.
+#   3. Re-run ops/check_pinned_baseline.py.
+#   4. Re-run tests/ops/test_pinned_baseline.py.
+#   5. Document the bump in CHANGELOG.md under "Pin baseline".
+#
+# Captured at 2026-08-02 against the Ubuntu 26.04 LTS host baseline.
+
+# Core deps — discover + script + execute + record + vision
+
+# Tree access (Windows)
+uiautomation==2.0.29        # Microsoft UIAutomation wrapper
+pywinauto==0.6.9            # Fallback for some control types
+
+# Capture + vision (cross-platform)
+mss==10.2.0                 # Fast multi-monitor screenshot
+opencv-python-headless==4.13.0.92   # Frame processing, video codec, template matching
+numpy==2.4.6                # Array backing for frames
+
+# Linux backend
+# pyatspi>=0.0.4            # AT-SPI tree access (install on Linux: apt install python3-pyatspi)
+
+# Browser/CDP route (L7)
+websockets==17.0.1          # CDP WebSocket transport (loopback only)
+
+# Development
+pytest==9.0.3               # Test runner
+pytest-xdist==3.6.1         # Parallel test runner
